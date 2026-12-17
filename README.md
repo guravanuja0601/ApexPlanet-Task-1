@@ -44,13 +44,6 @@ Fill in the actual values used in your setup:
 | Attacker IP | [Add lab IP] |
 | Target IP | [Add lab IP] |
 
-## Evidence Checklist
-- [ ] Kali Linux VM screenshot
-- [ ] Metasploitable 2 or DVWA VM screenshot
-- [ ] Host-Only network configuration screenshot
-- [ ] Wireshark test-capture screenshot
-- [ ] Lab setup report
-- [ ] Five-minute lab walkthrough video
 
 ## Learning Outcome
 This task provided a foundation in cybersecurity terminology, Linux command-line operations, networking, cryptography, and common security tools. The isolated lab provides a controlled environment for future practical exercises.
