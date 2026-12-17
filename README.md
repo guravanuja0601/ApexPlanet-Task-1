@@ -21,8 +21,7 @@ ApexPlanet_Task1_GitHub/
 ├── notes/
 │   └── cybersecurity-foundations.md
 ├── linux-cheat-sheet.md
-└── evidence/
-    └── README.md
+
 ```
 
 ## Lab Safety and Scope
